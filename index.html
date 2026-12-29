@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="it-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siteelite | Applicazioni gestionali e siti su misura</title>
+<meta name="description" content="Applicazioni gestionali e siti su misura per aziende di ogni tipo, in tutta la Svizzera. Sai prima quanto ti resta in tasca. Preventivo gratuito.">
+<link rel="canonical" href="https://siteelite.ch/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#FBF8F3">
+<meta property="og:site_name" content="Siteelite">
+<meta property="og:title" content="Siteelite. Il conto arriva dopo. Tu lo sai prima.">
+<meta property="og:description" content="L'applicazione su misura per gestire la tua azienda: fornitori, stipendi, AVS, LPP, IVA e imposte già in conto. Sai prima quanto ti resta in tasca.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://siteelite.ch/">
+<meta property="og:locale" content="it_CH">
+<meta property="og:image" content="https://siteelite.ch/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Siteelite: il conto arriva dopo, tu lo sai prima">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://siteelite.ch/#azienda","name":"Siteelite","legalName":"Siteelite-be your best Sagl","url":"https://siteelite.ch/","logo":"https://siteelite.ch/img/logo-512.png","image":"https://siteelite.ch/img/og.jpg","telephone":"+41788198592","identifier":"CHE-444.509.831","address":{"@type":"PostalAddress","streetAddress":"Via Gerso 17","postalCode":"6900","addressLocality":"Lugano","addressRegion":"TI","addressCountry":"CH"},"areaServed":{"@type":"Country","name":"Svizzera"},"knowsLanguage":"it","description":"Applicazioni gestionali e siti costruiti su misura per aziende di ogni tipo: artigiani, negozi, studi, ristoranti, imprese."},{"@type":"WebSite","@id":"https://siteelite.ch/#sito","url":"https://siteelite.ch/","name":"Siteelite","inLanguage":"it-CH","publisher":{"@id":"https://siteelite.ch/#azienda"}}]}</script>
+<style>
+/* Piano: tela chiara, schede molto arrotondate con ombre morbide. In apertura lo schermo del programma (computer e telefono) con due fotografie di mestieri, poi striscia scorrevole dei mestieri e dodici schede fotografiche. Nessun prezzo. Un accento con sfumatura per palette (Blu, Notte, Rosso, Verde: selettore in basso). Titoli e testo in Geist, una frase in corsivo Instrument Serif, cifre in Geist Mono. Colonna da 1120px. */
+@font-face{font-family:"Geist";src:url("fonts/geist.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url("fonts/geist-mono.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("fonts/instrument-serif-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#FFFFFF;--surface:#F4F5F8;--card:#FFFFFF;--text:#0B0D12;--muted:#5A6170;--line:#E5E7EC;--acc:#2563FF;--acc2:#7C4DFF;--on-acc:#FFFFFF;--acc-text:#1D4FE0;--acc-soft:#9DB6FF;--tint:rgba(37,99,255,.09);--deep:#0B0D12;--deep-text:#F4F5F7;--deep-muted:#A3A9B5;--deep-card:#171A22;--shadow:0 1px 2px rgba(16,24,40,.06),0 16px 36px -10px rgba(16,24,40,.16);--ok:#0B7A54;color-scheme:light;--sans:"Geist",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;--wrap:1120px;--gut:clamp(18px,4.5vw,40px)}
+:root:has(#pal-notte:checked){--bg:#07080C;--surface:#0E1016;--card:#12151C;--text:#F1F3F7;--muted:#9BA3B4;--line:#232834;--acc:#5B8DFF;--acc2:#38D6FF;--on-acc:#05070C;--acc-text:#8FB0FF;--acc-soft:#8FB0FF;--tint:rgba(91,141,255,.15);--deep:#000000;--deep-text:#F1F3F7;--deep-muted:#9BA3B4;--deep-card:#101319;--shadow:0 0 0 1px rgba(255,255,255,.05),0 20px 40px -12px rgba(0,0,0,.75);color-scheme:dark}
+:root:has(#pal-rosso:checked){--surface:#F6F5F3;--text:#0C0C0E;--muted:#5E6068;--line:#E7E6E2;--acc:#E4002B;--acc2:#FF6A3D;--acc-text:#C8001F;--acc-soft:#FF8A9B;--tint:rgba(228,0,43,.07);--deep:#0C0C0E}
+:root{--bg:#FBF8F3;--surface:#F3ECE1;--card:#FFFFFF;--text:#1E1418;--muted:#6B5C5F;--line:#E6DCCD;--acc:#6E2F45;--acc2:#A9683C;--on-acc:#FFF8EE;--acc-text:#623442;--acc-soft:#DCC6A2;--tint:rgba(98,52,66,.09);--deep:#1C1014;--deep-text:#F6EFE6;--deep-muted:#BBA9A3;--deep-card:#2A181E;--stage-a:#150B0F;--stage-b:#2B141C}
+:root:has(#pal-verde:checked){--bg:#FAF8F2;--surface:#F0EDE2;--text:#0F2A22;--muted:#56655D;--line:#E2DED0;--acc:#0E7A55;--acc2:#12A29A;--acc-text:#0B6747;--acc-soft:#86E2B7;--tint:rgba(14,122,85,.1);--deep:#0F2A22;--deep-text:#F5F2E9;--deep-muted:#A9BDB4;--deep-card:#17382E}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.55 var(--sans);overflow-x:hidden;padding-bottom:76px;-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+h1,h2,h3{font-family:var(--sans);text-wrap:balance;margin:0;font-weight:650;letter-spacing:-.035em}
+h2{font-size:clamp(2rem,6vw,3.3rem);line-height:1.02}
+h3{font-size:1.15rem;line-height:1.2;letter-spacing:-.02em;font-weight:600}
+h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.015em;color:var(--acc);background:linear-gradient(95deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-right:.08em}
+p{margin:0}a{color:inherit}img{max-width:100%;height:auto}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+section{padding:clamp(48px,7.5vw,96px) 0}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:var(--tint);color:var(--acc-text);font-weight:550;font-size:.85rem;line-height:1;margin-bottom:16px}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.lead{font-size:clamp(1.08rem,2vw,1.22rem);line-height:1.5;color:var(--muted);max-width:34em;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:.5em 1.5em;border-radius:999px;border:0;font:600 1rem/1.15 var(--sans);text-align:center;text-decoration:none;color:var(--text);background:var(--surface);cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn.go{background:var(--acc);color:var(--on-acc);box-shadow:0 10px 24px -10px var(--acc)}
+.btn.go:hover{box-shadow:0 16px 30px -10px var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.deep{background:var(--deep);color:var(--deep-text);--text:var(--deep-text);--muted:var(--deep-muted);--line:rgba(255,255,255,.16);--card:var(--deep-card);--surface:rgba(255,255,255,.08);--tint:rgba(255,255,255,.1);--acc-text:var(--acc-soft)}
+.island{border-radius:clamp(24px,4vw,40px);margin:0 clamp(8px,1.6vw,22px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}}
+@keyframes rise{from{opacity:.55;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes float{50%{translate:0 -9px}}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand img{display:block;width:auto;filter:var(--logo-f,none)}
+.brand .lg-b{display:none}
+:root .brand .lg-k{display:none}
+:root .brand .lg-b{display:block}
+.brand .lg-m{height:48px}.brand .lg-w{height:17px}
+@media (max-width:560px){.brand{gap:9px}.brand .lg-m{height:44px}.brand .lg-w{height:16px}.top .btn .xs{display:none}.top .wrap{gap:12px}}
+@media (max-width:389px){.brand{gap:8px}.brand .lg-m{height:40px}.brand .lg-w{height:13.5px}}
+@media (max-width:359px){.brand{gap:7px}.brand .lg-m{height:36px}.brand .lg-w{height:11px}}
+
+@property --lg-a{syntax:"<angle>";inherits:false;initial-value:384deg}
+@keyframes lg-sym{0%{--lg-a:0deg;scale:1.3}100%{--lg-a:384deg;scale:1}}
+@keyframes lg-wrd{0%{opacity:0;clip-path:inset(0 100% 0 0);translate:-10px 0}100%{opacity:1;clip-path:inset(0 0 0 0);translate:0 0}}
+.brand .lg-m{-webkit-mask-image:conic-gradient(#000 calc(var(--lg-a) - 24deg),transparent var(--lg-a));mask-image:conic-gradient(#000 calc(var(--lg-a) - 24deg),transparent var(--lg-a));transform-origin:50% 50%}
+.top .brand .lg-m,.foot .brand.go .lg-m{animation:lg-sym 1s cubic-bezier(.45,.05,.25,1) .12s backwards}
+.top .brand .lg-w,.foot .brand.go .lg-w{animation:lg-wrd .7s cubic-bezier(.2,.7,.2,1) .78s backwards}
+.brand .lg-m.done{-webkit-mask-image:none;mask-image:none}
+.foot .brand.wait img{opacity:0}
+.foot .brand .lg-m{height:60px}.foot .brand .lg-w{height:18px}
+@media (max-width:560px){.foot .brand .lg-m{height:54px}.foot .brand .lg-w{height:16.5px}}
+
+:root:has(#pal-notte:checked){--logo-f:invert(1)}
+.brand b{font-weight:700;background:linear-gradient(95deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--acc)}
+.nav{display:none;gap:28px;font-size:.94rem;font-weight:500;color:var(--muted)}
+.nav a{text-decoration:none;white-space:nowrap;transition:color .15s}
+.nav a:hover{color:var(--text)}
+.top .btn{min-height:40px;padding:.3em 1.1em;font-size:.9rem}
+@media (min-width:1020px){.nav{display:flex}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inizio" aria-label="Siteelite, torna all'inizio"><img class="lg-m lg-k" src="img/logo-simbolo.png" alt="" width="169" height="168"><img class="lg-w lg-k" src="img/logo-scritta.png" alt="Siteelite" width="477" height="44"><img class="lg-m lg-b" src="img/logo-simbolo-b.png" alt="" width="169" height="168"><img class="lg-w lg-b" src="img/logo-scritta-b.png" alt="Siteelite" width="477" height="44"></a>
+    <nav class="nav" aria-label="Sezioni">
+      <a href="#servizi">Cosa facciamo</a>
+      <a href="#mestieri">Esempi</a>
+      <a href="#demo">Demo</a>
+      <a href="#prezzi">Prezzi</a>
+      <a href="#metodo">Come lavoriamo</a>
+    </nav>
+    <a class="btn go" href="#contatto" aria-label="Preventivo gratuito">Preventivo<span class="xs">&nbsp;gratuito</span></a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;padding:clamp(28px,5vw,64px) 0 clamp(36px,6vw,72px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-140px -10% auto -10%;height:760px;z-index:0;pointer-events:none;background:radial-gradient(38% 46% at 78% 30%,color-mix(in srgb,var(--acc) 30%,transparent),transparent 72%),radial-gradient(34% 40% at 98% 62%,color-mix(in srgb,var(--acc2) 30%,transparent),transparent 72%),radial-gradient(30% 36% at 8% 6%,color-mix(in srgb,var(--acc2) 14%,transparent),transparent 72%);filter:blur(18px)}
+.hero-grid{position:relative;z-index:1;display:grid;gap:clamp(30px,5vw,56px);align-items:center}
+@media (min-width:940px){.hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}.hero h1{font-size:clamp(2.5rem,4.3vw,3.6rem)}}
+@media (min-width:940px){.hero-grid{grid-template-areas:"top viz" "rest viz";row-gap:0}.h-top{grid-area:top;align-self:end}.h-rest{grid-area:rest;align-self:start}.viz{grid-area:viz;align-self:center}}
+@media (max-width:939.98px){.hero-grid{gap:22px}.hero h1{margin-bottom:0}}
+.need{font-size:clamp(1.05rem,4.5vw,1.28rem);font-weight:600;letter-spacing:-.02em;line-height:1.25;max-width:21em;margin-bottom:16px;padding-left:13px;border-left:3px solid var(--acc);border-image:linear-gradient(180deg,var(--acc),var(--acc2)) 1}
+.hero h1{font-size:clamp(1.95rem,9.6vw,3.2rem);line-height:.98;letter-spacing:-.052em;font-weight:680;margin-bottom:.3em}
+.hero h1 em{font-size:1.1em;display:inline-block;line-height:1}
+.hero .lead{margin-top:0;color:var(--text);opacity:.86}
+.hero .lead b{font-weight:650}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.trio{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.92rem;font-weight:500;color:var(--muted)}
+.trio li{display:flex;align-items:center;gap:8px}
+.trio li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath fill-rule='evenodd' d='M11 0a11 11 0 110 22 11 11 0 010-22zm5.9 7.1a1.2 1.2 0 00-1.7 0l-6 6-2.4-2.4a1.2 1.2 0 10-1.7 1.7l3.2 3.2a1.2 1.2 0 001.7 0l6.9-6.8a1.2 1.2 0 000-1.7z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath fill-rule='evenodd' d='M11 0a11 11 0 110 22 11 11 0 010-22zm5.9 7.1a1.2 1.2 0 00-1.7 0l-6 6-2.4-2.4a1.2 1.2 0 10-1.7 1.7l3.2 3.2a1.2 1.2 0 001.7 0l6.9-6.8a1.2 1.2 0 000-1.7z'/%3E%3C/svg%3E") center/contain no-repeat}
+.viz{position:relative;margin:34px 6px 40px;padding-bottom:31%;container-type:inline-size}
+.viz::before{content:"";position:absolute;z-index:0;inset:-30px -12px -20px;border-radius:clamp(24px,6cqw,38px);background:radial-gradient(75% 60% at 85% 8%,color-mix(in srgb,var(--acc) 62%,transparent),transparent 70%),radial-gradient(60% 55% at 0% 100%,color-mix(in srgb,var(--acc2) 55%,transparent),transparent 72%),linear-gradient(160deg,var(--stage-a,#0B0D12),var(--stage-b,#131A2C));box-shadow:0 30px 60px -30px rgba(11,13,18,.55)}
+.viz::after{content:"";position:absolute;z-index:0;inset:-30px -12px -20px;border-radius:clamp(24px,6cqw,38px);background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:34px 34px;-webkit-mask:radial-gradient(90% 80% at 50% 100%,#000,transparent 75%);mask:radial-gradient(90% 80% at 50% 100%,#000,transparent 75%);pointer-events:none}
+.lap{position:relative;z-index:1;margin:0 5% 0 3.5%;font-size:10px;font-size:clamp(7.2px,2.6cqw,12px);line-height:1.25}
+.lap-scr{background:#0B0D12;padding:.75em .75em .9em;border-radius:1.5em 1.5em 0 0;box-shadow:0 34px 60px -30px rgba(11,13,18,.6),0 0 0 1px rgba(255,255,255,.1)}
+.lap-base{position:relative;height:1.15em;margin:0 -7.5%;background:linear-gradient(180deg,#E6E9EF,#B7BDC9);border-radius:.15em .15em 1.2em 1.2em;box-shadow:0 20px 30px -16px rgba(11,13,18,.5)}
+.lap-base::before{content:"";position:absolute;left:50%;top:0;width:15%;height:.42em;transform:translateX(-50%);background:#A9AFBC;border-radius:0 0 .5em .5em}
+.app{display:grid;grid-template-columns:9.2em minmax(0,1fr);aspect-ratio:16/10.5;background:#F3F4F7;color:#0B0D12;border-radius:.75em;overflow:hidden}
+.app-side{background:#fff;border-right:1px solid #E5E7EC;padding:1em .65em;display:grid;gap:.22em;align-content:start}
+.app-side strong{display:flex;align-items:center;gap:.5em;padding:.1em .45em .75em;font-size:1.04em;letter-spacing:-.02em;white-space:nowrap}
+.app-side strong::before{content:"";flex:none;width:1.35em;height:1.35em;border-radius:.42em;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.app-side span{padding:.48em .6em;border-radius:.55em;color:#5A6170;font-weight:500;white-space:nowrap}
+.app-side span.s1{background:color-mix(in srgb,var(--acc) 13%,#fff);color:#0B0D12}
+.app-side span.s1,.app-side span.s2,.app-side span.s3,.app-side span.s4,.app-side span.s5{animation:hl 20s infinite}
+.app-side span.s1,.sc:nth-child(1),.toast:nth-child(1){animation-delay:-.5s}.app-side span.s2,.sc:nth-child(2),.toast:nth-child(2){animation-delay:3.5s}.app-side span.s3,.sc:nth-child(3),.toast:nth-child(3){animation-delay:7.5s}.app-side span.s4,.sc:nth-child(4),.toast:nth-child(4){animation-delay:11.5s}.app-side span.s5,.sc:nth-child(5),.toast:nth-child(5){animation-delay:15.5s}
+.app-main{position:relative;min-width:0}
+.sc{position:absolute;inset:0;display:grid;gap:.75em;align-content:start;padding:1.05em 1.15em;opacity:0;animation:cyc 20s infinite}
+.sc:first-child{opacity:1}
+.app-top{display:flex;justify-content:space-between;align-items:center;gap:1em}
+.app-top b{font-size:1.36em;letter-spacing:-.035em;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.app-top b{white-space:nowrap}
+.app-top i{font-style:normal;font-weight:650;font-size:.84em;padding:.5em .9em;border-radius:99px;background:#E3EAF6;color:#1F3A6E;white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6em}
+.kpis div{display:grid;gap:.18em;padding:.7em .8em;border-radius:.8em;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.06);min-width:0}
+.kpis span{font-size:.84em;color:#5A6170;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpis b{font:680 1.75em/1 var(--sans);letter-spacing:-.04em;white-space:nowrap}
+.kpis div:first-child{background:linear-gradient(120deg,var(--acc),var(--acc2));color:var(--on-acc)}
+.kpis div:first-child span{color:inherit;opacity:.9}
+.docs{display:grid;gap:.42em}
+.docs div{display:flex;align-items:center;gap:.8em;padding:.58em .8em;border-radius:.7em;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.docs span{font-weight:500;white-space:nowrap}
+.docs em{font-style:normal;font-weight:650;font-size:.8em;padding:.36em .75em;border-radius:99px;background:#EEF0F4;color:#3A404D;white-space:nowrap}
+.docs em.ok{background:#DDF5EA;color:#0B7A54}
+.docs em.go{background:var(--acc);color:var(--on-acc)}
+.docs em.bad,.hrs em.bad{background:#FBE3E1;color:#B42318}.docs em.warn,.hrs em.warn{background:#FDEFD9;color:#A85E00}.docs em.info,.hrs em.info{background:#E3EAF6;color:#1F3A6E}
+.docs span{overflow:hidden;text-overflow:ellipsis}
+.jobs,.hrs{display:grid;gap:.42em}
+.jobs div{display:grid;grid-template-columns:3.1em minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:.7em;padding:.6em .8em;border-radius:.7em;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.jobs span,.hrs span{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jobs u{position:relative;display:block;height:.6em;border-radius:99px;background:#E3E6EC;overflow:hidden;text-decoration:none}
+.jobs u::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:99px;background:#8A93A6}
+.jobs u.pos::after{background:#137A4B}
+.jobs em{font-style:normal;font-family:var(--mono);font-weight:500;font-size:.92em;white-space:nowrap;color:#0B0D12}
+.hrs div{display:grid;grid-template-columns:3.6em minmax(0,1fr) 2.2em auto;align-items:center;gap:.6em;padding:.55em .8em;border-radius:.7em;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.hrs b{font-family:var(--mono);font-weight:500;text-align:right}
+.hrs em{font-style:normal;font-weight:650;font-size:.78em;padding:.36em .7em;border-radius:99px;background:#DDF5EA;color:#0B7A54;white-space:nowrap}
+.qt{display:grid;gap:.42em}
+.qt div{display:grid;grid-template-columns:minmax(0,1fr) 5.2em 5.4em;align-items:center;gap:.6em;padding:.5em .8em;border-radius:.7em;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.qt span{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qt em{font-style:normal;font-family:var(--mono);font-size:.9em;text-align:center;padding:.32em .3em;border-radius:.5em;border:1.5px solid var(--acc);background:color-mix(in srgb,var(--acc) 9%,#fff);color:#0B0D12;white-space:nowrap}
+.qt b{font-family:var(--mono);font-weight:500;text-align:right}
+.qt div.tot{grid-template-columns:minmax(0,1fr) auto;background:#0B0D12;color:#fff;padding:.7em .8em}
+.qt div.tot b{font-size:1.15em}
+.scr .go{margin-top:.2em;text-align:center;font-weight:650;padding:.75em;border-radius:99px;background:var(--acc);color:var(--on-acc)}
+.scr .sig{margin-top:.3em;background:#fff;border-radius:.9em;padding:.6em .75em .7em;display:grid;gap:.2em;box-shadow:0 1px 2px rgba(16,24,40,.06)}
+.scr .sig svg{width:78%;height:auto;display:block}
+.scr .sig small{color:#0B7A54;font-weight:600;font-size:.86em}
+@keyframes hl{0%,22.5%,100%{background:transparent;color:#5A6170}2.5%,20%{background:color-mix(in srgb,var(--acc) 13%,#fff);color:#0B0D12}}
+.phone{position:absolute;z-index:2;right:-2%;bottom:2%;bottom:2cqw;width:25%;aspect-ratio:9/17.4;background:#0B0D12;border-radius:22px;border-radius:clamp(15px,4.9cqw,26px);padding:5px;padding:clamp(3px,1.2cqw,6px);box-shadow:0 26px 46px -14px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.14);animation:float 7s ease-in-out infinite}
+.scr{position:relative;height:100%;border-radius:17px;border-radius:clamp(12px,3.8cqw,20px);background:#F5F6F8;color:#0B0D12;font-size:7px;font-size:clamp(5.4px,1.5cqw,7.8px);line-height:1.25;overflow:hidden;padding:1.5em .85em 3.4em;display:flex;flex-direction:column;gap:.6em}
+.scr .t{display:grid;gap:.15em;margin-bottom:.25em}
+.scr .t b{font-size:1.5em;letter-spacing:-.03em}
+.scr .t span{color:#5A6170;white-space:nowrap}
+.scr .r{background:#fff;border-radius:.9em;padding:.7em .75em;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15em .5em;box-shadow:0 1px 2px rgba(16,24,40,.06)}
+.scr .r span{color:#5A6170;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scr .r b{font-family:var(--mono);font-weight:500;white-space:nowrap}
+.scr .r i{grid-column:1/-1;justify-self:start;font-style:normal;font-weight:600;font-size:.85em;padding:.3em .6em;border-radius:99px;background:#EEF0F4;color:#3A404D}
+.scr .r i.ok{background:#DDF5EA;color:#0B7A54}
+.scr .r i.wa{background:var(--acc);color:var(--on-acc)}
+.scr .dock{position:absolute;left:.85em;right:.85em;bottom:.7em;display:flex;justify-content:space-around;padding:.75em .3em .1em;border-top:1px solid #E3E6EC}
+.scr .dock i{width:1.55em;height:1.55em;border-radius:.48em;background:#D9DDE5}
+.scr .dock i.on{background:var(--acc)}
+.tag{position:absolute;z-index:4;padding:.6em 1.05em;border-radius:99px;background:linear-gradient(95deg,var(--acc),var(--acc2));color:var(--on-acc);font-weight:650;font-size:.82rem;font-size:clamp(.78rem,3.4cqw,1rem);line-height:1.1;white-space:nowrap;box-shadow:0 12px 24px -10px var(--acc),0 0 0 3px rgba(255,255,255,.16)}
+.tag.tg1{left:0;top:-17px;animation:float 6s ease-in-out -2s infinite}
+.toasts{position:absolute;z-index:3;left:2%;bottom:11%;bottom:11cqw;height:42px;width:66%}
+.toast{position:absolute;left:0;top:0;display:flex;align-items:center;gap:9px;padding:9px 14px 9px 10px;border-radius:15px;background:#fff;color:#0B0D12;box-shadow:0 14px 30px -12px rgba(0,0,0,.6);font-size:.82rem;font-weight:600;line-height:1.15;white-space:nowrap;opacity:0;animation:cyc 20s infinite}
+.toast:first-child{opacity:1}
+.toast i{flex:none;width:24px;height:24px;border-radius:50%;background:#DDF5EA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6 11.5l3.2 3.2L16 8' fill='none' stroke='%230B7A54' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/70% no-repeat}
+.cap{position:absolute;z-index:1;left:2%;bottom:0;font-size:.74rem;color:rgba(255,255,255,.62)}
+@keyframes cyc{0%{opacity:0}2.5%,20%{opacity:1}22.5%,100%{opacity:0}}
+.viz.hub{padding-bottom:0;aspect-ratio:1/1.34;margin-bottom:64px}
+.wires{position:absolute;z-index:1;inset:0;width:100%;height:100%;overflow:visible}
+.wires path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.wires .w0 path{stroke:rgba(255,255,255,.2);stroke-width:1.4px}
+.wires .w1 path{stroke:#fff;stroke-width:3px;stroke-dasharray:7 93;stroke-dashoffset:100;animation:flow 2.8s linear infinite;filter:drop-shadow(0 0 5px var(--acc-soft))}
+.wires .w1 path:nth-child(2){animation-delay:-.5s}.wires .w1 path:nth-child(3){animation-delay:-1.1s}.wires .w1 path:nth-child(4){animation-delay:-1.6s}.wires .w1 path:nth-child(5){animation-delay:-2.1s}.wires .w1 path:nth-child(6){animation-delay:-.9s}
+@keyframes flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes bob{50%{translate:0 -5px}}
+.node{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:.5em;padding:.55em .95em .55em .6em;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);color:#fff;font-weight:600;font-size:.8rem;font-size:clamp(.7rem,3.5cqw,1rem);line-height:1;white-space:nowrap;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:bob 6s ease-in-out infinite}
+.node svg{width:1.55em;height:1.55em;padding:.28em;border-radius:50%;background:#fff;color:#0B0D12}
+.node.n1{left:3%;top:10%}.node.n2{left:50%;top:.3%;margin-left:-2.6em;animation-delay:-1s}.node.n3{right:2%;top:10.5%;animation-delay:-2s}
+.node.n4{left:3%;bottom:11%;animation-delay:-3s}.node.n5{left:50%;bottom:.3%;margin-left:-3.8em;animation-delay:-4s}.node.n6{right:3%;bottom:11.5%;animation-delay:-5s}
+.core{position:absolute;z-index:3;left:50%;top:50%;translate:-50% -50%;width:74%;padding:1.15em 1.25em .7em;border-radius:1.6em;background:#fff;color:#0B0D12;font-size:11px;font-size:clamp(10px,3.5cqw,15.5px);box-shadow:0 0 0 1px rgba(255,255,255,.5),0 24px 60px -14px color-mix(in srgb,var(--acc) 70%,#000),0 0 70px -10px var(--acc)}
+.core .live{display:flex;align-items:center;gap:.5em;margin:0;font-weight:700;font-size:1.22em;line-height:1.1;letter-spacing:-.025em;white-space:nowrap}
+.core .live i{flex:none;width:.58em;height:.58em;border-radius:50%;background:#16A34A;animation:ping 2s ease-out infinite}
+.core .live em{margin-left:auto;font:400 .68em/1 var(--mono);color:#5A6170;letter-spacing:0}
+.core .big{display:flex;align-items:baseline;justify-content:space-between;gap:.6em;margin:0;padding:.75em 0 .35em;border-top:2px solid #0B0D12}
+.core small{font-size:1em;font-weight:650;color:#0B0D12;white-space:nowrap}
+.core strong{display:flex;align-items:baseline;gap:.22em;font:700 2.5em/1 var(--sans);letter-spacing:-.05em;white-space:nowrap}
+.core strong i{font-style:normal;font-size:.42em;font-weight:650;letter-spacing:-.01em;color:#5A6170}
+.core strong b{font-weight:700;background:linear-gradient(95deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-variant-numeric:tabular-nums}
+.st{margin-top:.75em}
+.st>div{display:flex;justify-content:space-between;align-items:center;gap:.6em;padding:.5em 0;border-top:1px solid #E6E8EE;line-height:1.2;animation:rowin .55s cubic-bezier(.2,.7,.2,1) both}
+.st>div:nth-child(1){animation-delay:.5s}.st>div:nth-child(2){animation-delay:.75s}.st>div:nth-child(3){animation-delay:1s}.st>div:nth-child(4){animation-delay:1.25s}.st>div:nth-child(5){animation-delay:1.5s}
+.st span{color:#3B4250;white-space:nowrap}
+.st b{font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;color:#3B4250}
+.st .in span,.st .in b{font-weight:650;color:#0B0D12}
+.st .al b{min-width:1.7em;text-align:center;padding:.14em .5em;border-radius:99px;background:#FDECEA;color:#B42318}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(22,163,74,.55)}70%,100%{box-shadow:0 0 0 .6em rgba(22,163,74,0)}}
+@keyframes rowin{from{opacity:0;translate:0 7px}}
+.viz.hub .cap{left:50%;translate:-50% 0;bottom:-50px;font-size:.82rem;color:var(--muted);white-space:nowrap}
+.viz.hub .cap a{display:inline-block;padding:.55em .1em;color:var(--acc);font-weight:650;text-decoration:none}
+.viz.hub .cap a:hover{text-decoration:underline}
+.viz-go{position:absolute;z-index:5;inset:-30px -12px -20px;border-radius:clamp(24px,6cqw,38px);cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.node{display:inline-grid;justify-items:start}
+.node .f{grid-area:1/1;display:inline-flex;align-items:center;gap:.5em}
+.node .fb{opacity:0}
+.node .fa{animation:fa 9s ease-in-out infinite}.node .fb{animation:fb 9s ease-in-out infinite}
+.node.n2 .f{animation-delay:-1.5s}.node.n3 .f{animation-delay:-3s}.node.n4 .f{animation-delay:-4.5s}.node.n5 .f{animation-delay:-6s}.node.n6 .f{animation-delay:-7.5s}
+.node.n2,.node.n5{left:0;right:0;margin-left:auto;margin-right:auto;width:max-content}
+@keyframes fa{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
+@keyframes fb{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+.shot2{position:relative;container-type:inline-size;align-self:start;border-radius:clamp(22px,4vw,32px);padding:30px 14px 74px;overflow:hidden;background:radial-gradient(75% 60% at 85% 8%,color-mix(in srgb,var(--acc) 62%,transparent),transparent 70%),radial-gradient(60% 55% at 0% 100%,color-mix(in srgb,var(--acc2) 55%,transparent),transparent 72%),linear-gradient(160deg,var(--stage-a,#0B0D12),var(--stage-b,#131A2C))}
+.shot2 .lap{margin:0 1.5%}
+.shot2 .toasts{left:16px;right:16px;width:auto;bottom:18px}
+.shot2 .cap{left:auto;right:16px;bottom:30px}
+@media (max-width:520px){.shot2 .cap{display:none}}
+@media (min-width:900px){.shot2{position:sticky;top:84px}}
+.mq{position:relative;z-index:1;margin-top:clamp(30px,5.5vw,60px)}
+.mq-cap{font-size:.85rem;font-weight:550;color:var(--muted);margin-bottom:10px}
+.mq-view{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.mq-track{display:flex;width:max-content;animation:mq 60s linear infinite}
+.mq-view:hover .mq-track{animation-play-state:paused}
+.mq ul{display:flex;list-style:none;margin:0;padding:0}
+.mq li{display:flex;align-items:center;gap:clamp(14px,3vw,26px);padding-right:clamp(14px,3vw,26px);font-weight:600;font-size:clamp(1.15rem,4vw,1.6rem);letter-spacing:-.035em;white-space:nowrap}
+.mq li::after{content:"";width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.mq li.you{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.4rem,4.8vw,1.95rem);letter-spacing:-.01em;color:var(--acc-text)}
+@media (prefers-reduced-motion:reduce){.mq-view{-webkit-mask:none;mask:none}.mq-track{width:auto}.mq ul{flex-wrap:wrap;row-gap:8px}.mq ul[aria-hidden]{display:none}}
+</style>
+<section class="hero" id="inizio">
+  <div class="wrap hero-grid">
+    <div class="h-top">
+      <p class="need">L'applicazione su misura per gestire la tua azienda</p>
+      <h1>Il conto arriva dopo.<br><em>Tu lo sai prima.</em></h1>
+    </div>
+    <div class="viz hub">
+      <p class="sr">Immagine: fatture, clienti, ore, IVA, preventivi, dipendenti, incassi, scadenze, fornitori, magazzino, imposte, AVS e LPP confluiscono in una sola applicazione che fa i conti in anticipo. Dagli incassi del mese toglie fornitori, stipendi e tredicesime, AVS, LPP e assicurazioni, IVA e imposte, e mostra quanto ti resta in tasca.</p>
+      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="w0"><path d="M16 14L50 50" pathLength="100"/><path d="M50 4L50 50" pathLength="100"/><path d="M82 14L50 50" pathLength="100"/><path d="M18 85L50 50" pathLength="100"/><path d="M50 96L50 50" pathLength="100"/><path d="M82 85L50 50" pathLength="100"/></g><g class="w1"><path d="M16 14L50 50" pathLength="100"/><path d="M50 4L50 50" pathLength="100"/><path d="M82 14L50 50" pathLength="100"/><path d="M18 85L50 50" pathLength="100"/><path d="M50 96L50 50" pathLength="100"/><path d="M82 85L50 50" pathLength="100"/></g></svg>
+      <span class="node n1" aria-hidden="true"><span class="f fa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM8 8h8M8 12h3M13 12h3M8 16h3M13 16h3"/></svg>Fatture</span><span class="f fb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>Clienti</span></span>
+      <span class="node n2" aria-hidden="true"><span class="f fa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 3"/></svg>Ore</span><span class="f fb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg>IVA</span></span>
+      <span class="node n3" aria-hidden="true"><span class="f fa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></svg>Preventivi</span><span class="f fb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.3M18.5 14.2a6 6 0 0 1 3 5.8"/></svg>Dipendenti</span></span>
+      <span class="node n4" aria-hidden="true"><span class="f fa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Incassi</span><span class="f fb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4zM4 10.5h16M8 3v4M16 3v4"/></svg>Scadenze</span></span>
+      <span class="node n5" aria-hidden="true"><span class="f fa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h11v9H2zM13 10h4l4 3.5V16h-8zM6.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Fornitori</span><span class="f fb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v12H3zM3 8h18M8 20v-7h8v7"/></svg>Magazzino</span></span>
+      <span class="node n6" aria-hidden="true"><span class="f fa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM16 17.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Imposte</span><span class="f fb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>AVS e LPP</span></span>
+      <div class="core" aria-hidden="true">
+        <p class="live"><i></i>Conti fatti prima<em>previsione</em></p>
+        <div class="st">
+          <div class="in"><span>Incassi del mese</span><b>CHF 38'400</b></div>
+          <div><span>Fornitori</span><b>− 14'200</b></div>
+          <div><span>Stipendi e tredicesime</span><b>− 9'800</b></div>
+          <div><span>AVS, LPP, assicurazioni</span><b>− 2'650</b></div>
+          <div><span>IVA e imposte</span><b>− 5'510</b></div>
+        </div>
+        <div class="big"><small>Ti resta in tasca</small><strong><i>CHF</i> <b id="hub-n">6'240</b></strong></div>
+      </div>
+      <span class="tag tg1" aria-hidden="true">La tua app</span>
+      <a class="viz-go" href="#demo" tabindex="-1" aria-hidden="true"></a>
+      <span class="cap">Esempio con dati inventati · <a href="#demo">Prova la demo ↓</a></span>
+    </div>
+    <div class="h-rest">
+      <p class="lead"><b>L'applicazione mette in conto fornitori, stipendi, tredicesime, AVS, LPP, IVA e imposte.</b> Tu fai il tuo mestiere, senza perdere ore sui conti. Quando fai un prezzo, compri o assumi, sai già quanto ti resta in tasca.</p>
+      <div class="cta">
+        <a class="btn go" href="#contatto">Chiedi un preventivo gratuito</a>
+        <a class="btn" href="#demo">Prova la demo</a>
+      </div>
+      <ul class="trio"><li>Fatta come la vuoi tu</li><li>A partire da CHF 199 al mese</li><li>oppure da CHF 2'900 una volta, senza canone</li></ul>
+    </div>
+  </div>
+  <div class="wrap mq">
+    <p class="mq-cap">Costruiamo applicazioni e siti per</p>
+    <div class="mq-view">
+      <div class="mq-track">
+        <ul><li>Parrucchieri</li><li>Falegnami</li><li>Ristoranti</li><li>Idraulici</li><li>Giardinieri</li><li>Negozi</li><li>Elettricisti</li><li>Pittori</li><li>Garage</li><li>Estetiste</li><li>Imprese di costruzioni</li><li>Bar</li><li>Imprese di pulizia</li><li>Broker</li><li>Fiduciarie</li><li>Carrozzerie</li><li>Studi tecnici</li><li>Affitti brevi</li><li class="you">e il tuo</li></ul>
+        <ul aria-hidden="true"><li>Parrucchieri</li><li>Falegnami</li><li>Ristoranti</li><li>Idraulici</li><li>Giardinieri</li><li>Negozi</li><li>Elettricisti</li><li>Pittori</li><li>Garage</li><li>Estetiste</li><li>Imprese di costruzioni</li><li>Bar</li><li>Imprese di pulizia</li><li>Broker</li><li>Fiduciarie</li><li>Carrozzerie</li><li>Studi tecnici</li><li>Affitti brevi</li><li class="you">e il tuo</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tablist{display:flex;gap:4px;margin-top:24px;padding:5px;border-radius:999px;width:max-content;max-width:100%;background:var(--surface)}
+.tablist label{cursor:pointer;min-width:0}
+.tablist input{position:absolute;opacity:0;pointer-events:none}
+.tablist span{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 clamp(13px,3.6vw,24px);border-radius:999px;font-weight:600;font-size:clamp(.88rem,3.4vw,1rem);white-space:nowrap;color:var(--muted);transition:background .18s,color .18s,box-shadow .18s}
+.tablist input:checked+span{background:var(--card);color:var(--text);box-shadow:0 1px 2px rgba(16,24,40,.1),0 6px 14px -6px rgba(16,24,40,.25)}
+.tablist input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.tp{margin-top:clamp(20px,3.6vw,32px);display:grid;gap:clamp(22px,4vw,44px);align-items:center;background:var(--surface);border-radius:clamp(24px,4vw,36px);padding:clamp(22px,4.4vw,48px)}
+@supports selector(:has(*)){.tp{display:none}.tabs:has(#tab-app:checked) .p-app,.tabs:has(#tab-siti:checked) .p-siti,.tabs:has(#tab-altro:checked) .p-altro{display:grid}}
+@media (min-width:900px){.tp.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.tp h3{font-size:clamp(1.55rem,4.2vw,2.3rem);font-weight:650;line-height:1.04;letter-spacing:-.035em}
+.feat{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:11px}
+.feat li{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:start}
+.feat li::before{content:"";width:22px;height:22px;margin-top:2px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath fill-rule='evenodd' d='M11 0a11 11 0 110 22 11 11 0 010-22zm5.9 7.1a1.2 1.2 0 00-1.7 0l-6 6-2.4-2.4a1.2 1.2 0 10-1.7 1.7l3.2 3.2a1.2 1.2 0 001.7 0l6.9-6.8a1.2 1.2 0 000-1.7z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath fill-rule='evenodd' d='M11 0a11 11 0 110 22 11 11 0 010-22zm5.9 7.1a1.2 1.2 0 00-1.7 0l-6 6-2.4-2.4a1.2 1.2 0 10-1.7 1.7l3.2 3.2a1.2 1.2 0 001.7 0l6.9-6.8a1.2 1.2 0 000-1.7z'/%3E%3C/svg%3E") center/contain no-repeat}
+.note{margin-top:16px;color:var(--muted);font-size:.95rem}
+.ba,.ba-h{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.ba-h{grid-template-columns:auto 1fr;gap:10px;align-items:baseline;font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.ba-h s{color:var(--muted)}.ba-h b{color:var(--acc-text)}
+.ba-h b::before{content:"→";margin-right:10px;color:var(--muted)}
+.ba li{display:grid;gap:3px;padding:12px 15px;border-radius:16px;background:var(--card);box-shadow:0 1px 2px rgba(16,24,40,.05)}
+@media (max-width:560px){#demo .chips{flex-wrap:nowrap;overflow-x:auto;margin-left:calc(var(--gut) * -1);margin-right:calc(var(--gut) * -1);padding:2px var(--gut) 6px;scrollbar-width:none}#demo .chips::-webkit-scrollbar{display:none}#demo .chips label{flex:none}.hero .cta .btn:not(.go){display:none}}
+.ba-more{display:none;margin-top:10px;min-height:44px;padding:.5em 1.1em;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--text);font:600 .92rem/1 var(--sans);cursor:pointer}
+@media (max-width:700px){.p-app.cut .ba-more{display:inline-flex;align-items:center}.p-app.cut:not(.all) .ba li:nth-child(n+6){display:none}}
+.ba s{color:var(--muted);font-size:.9rem;text-decoration-color:color-mix(in srgb,var(--muted) 60%,transparent)}
+.ba b{display:flex;gap:10px;align-items:baseline;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.ba b::before{content:"";flex:none;width:.78em;height:.78em;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.after{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:clamp(18px,3vw,28px)}
+.after p{color:var(--muted);font-size:.95rem;max-width:34ch}
+.board{background:var(--deep);color:var(--deep-text);border-radius:24px;padding:18px;display:grid;gap:8px;font-size:.9rem;box-shadow:0 30px 50px -22px rgba(0,0,0,.55);transform:rotate(.6deg)}
+.board>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 13px;border-radius:14px;background:rgba(255,255,255,.08)}
+.pill{font-size:.68rem;font-weight:650;letter-spacing:.03em;padding:6px 9px;border-radius:999px;white-space:nowrap}
+.pill.a{background:linear-gradient(95deg,var(--acc),var(--acc2));color:var(--on-acc)}.pill.b{background:#DDF5EA;color:#0B7A54}.pill.c{background:rgba(255,255,255,.16)}
+.board .split{display:flex;align-items:stretch;justify-content:flex-start;gap:3px;height:40px;padding:0;background:none;border-radius:0;font-size:.64rem;font-weight:600;letter-spacing:.03em;text-transform:uppercase;margin-top:6px}
+.split span{display:flex;align-items:center;justify-content:center;padding:0 4px;min-width:0;overflow:hidden;white-space:nowrap;border-radius:8px;background:rgba(255,255,255,.14)}
+.split span:last-child{background:linear-gradient(95deg,var(--acc),var(--acc2));color:var(--on-acc)}
+.board small{font-size:.74rem;opacity:.6}
+.browser{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(.6deg)}
+.browser .bar{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.browser .url{flex:1;min-width:0;font:400 .76rem/1 var(--mono);color:var(--muted);background:var(--surface);border-radius:999px;padding:9px 13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.langs{display:flex;gap:3px}
+.langs label{cursor:pointer}
+.langs input{position:absolute;opacity:0;pointer-events:none}
+.langs span{display:inline-flex;align-items:center;justify-content:center;width:36px;height:32px;border-radius:10px;font-weight:600;font-size:.76rem;color:var(--muted)}
+.langs input:checked+span{background:var(--text);color:var(--bg)}
+.langs input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.browser .page{position:relative;min-height:250px;display:grid;align-content:end;gap:10px;padding:clamp(18px,4vw,30px);color:#fff;background:#111}
+.browser .page img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.browser .page::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 10%,rgba(0,0,0,.8) 100%)}
+.browser .page>*:not(img){position:relative;z-index:1}
+.browser .page strong{font:650 clamp(1.4rem,4.4vw,2rem)/1.04 var(--sans);letter-spacing:-.035em}
+.browser .page p{font-size:.92rem;color:rgba(255,255,255,.88)}
+.browser .page span{justify-self:start;background:#fff;color:#0B0D12;font-weight:600;font-size:.86rem;padding:9px 15px;border-radius:999px}
+.minis{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.mini{background:var(--card);border-radius:20px;padding:16px 18px;display:grid;gap:4px;box-shadow:0 1px 2px rgba(16,24,40,.05);transition:transform .2s,box-shadow .2s}
+.mini:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.mini b{font-weight:600;letter-spacing:-.02em;display:flex;align-items:center;gap:9px}
+.mini b::before{content:"";flex:none;width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--acc),var(--acc2));transform:rotate(45deg)}
+.mini span{color:var(--muted);font-size:.92rem;line-height:1.4}
+</style>
+<section id="servizi">
+  <div class="wrap">
+    <p class="badge">La soluzione</p>
+    <h2>Cosa costruiamo <em>per te.</em></h2>
+    <div class="tabs">
+      <div class="tablist" role="radiogroup" aria-label="Servizi">
+        <label><input type="radio" name="tab" id="tab-app" value="app" checked><span>Applicazioni</span></label>
+        <label><input type="radio" name="tab" id="tab-siti" value="siti"><span>Siti</span></label>
+        <label><input type="radio" name="tab" id="tab-altro" value="altro"><span>Tutto il resto</span></label>
+      </div>
+      <div class="tp two p-app">
+        <div>
+          <h3>Un programma che fa l'ufficio al posto tuo.</h3>
+          <p class="ba-h"><s>Oggi</s><b>Con il tuo programma</b></p>
+          <ul class="ba">
+            <li><s>Assunzioni, acquisti e imposte «a occhio»</s><b>Vedi prima quanto ti costano e quanto ti resta in tasca</b></li>
+            <li><s>Non sai quali lavori rendono</s><b>Il risultato di ogni lavoro, dal prezzo al guadagno</b></li>
+            <li><s>Preventivi e fatture la sera, a mano</s><b>Listino già dentro: metti le quantità, sono pronti</b></li>
+            <li><s>Non sai chi ha lavorato dove</s><b>Le ore di ogni persona, lavoro per lavoro</b></li>
+            <li><s>Fornitori e materiale sparsi</s><b>Ordini, magazzino e pagamenti in un posto solo</b></li>
+            <li><s>Ore extra che nessuno fattura</s><b>Segnate come extra, pronte da fatturare</b></li>
+            <li><s>Lavori contestati dal cliente</s><b>Rapporto firmato dal cliente sul telefono</b></li>
+            <li><s>Rate e scadenze dimenticate</s><b>Ti mostra lui cosa seguire oggi</b></li>
+            <li><s>Appunti e sopralluoghi sui foglietti</s><b>Foto e note dettate a voce, dal telefono</b></li>
+          </ul>
+          <button type="button" class="ba-more" aria-expanded="false">Mostra tutte e 9</button>
+          <p class="note">Sono esempi: scegli tu cosa serve e lo costruiamo su misura. Le imposte sono una stima per pianificare: i conti ufficiali restano del tuo fiduciario.</p>
+        </div>
+        <div class="shot2">
+          <div class="lap" role="img" aria-label="Esempio di gestionale su un computer. Le schermate cambiano: il risultato di ogni lavoro dal prezzo al guadagno, un preventivo pronto in pochi secondi, le cose da seguire, le ore di ogni persona, fatture e incassi.">
+        <div class="lap-scr"><div class="app">
+          <div class="app-side"><strong>La tua ditta</strong><span class="s3">Inizio</span><span>Clienti</span><span>Lavori</span><span class="s4">Ore</span><span class="s2">Preventivi</span><span class="s5">Fatture</span><span class="s1">Risultato</span></div>
+          <div class="app-main">
+            <div class="sc">
+              <div class="app-top"><b>Dal prezzo al risultato</b><i>Ordine 118</i></div>
+              <div class="kpis"><div><span>Ti resta</span><b>16%</b></div><div><span>Risultato previsto</span><b>21%</b></div><div><span>Imposte, stima</span><b>5%</b></div></div>
+              <div class="jobs"><div><em>100%</em><span>Prezzo al cliente</span><u class="pos" style="--w:100%"></u></div><div><em>52%</em><span>Fornitori e materiale</span><u style="--w:52%"></u></div><div><em>18%</em><span>Ore interne</span><u style="--w:18%"></u></div><div><em>9%</em><span>Costi generali</span><u style="--w:9%"></u></div></div>
+            </div>
+            <div class="sc">
+              <div class="app-top"><b>Nuovo preventivo</b><i>Preventivi</i></div>
+              <div class="qt"><div><span>Servizio completo</span><em>3</em><b>1'350.00</b></div><div><span>Materiale</span><em>12 pz</em><b>540.00</b></div><div><span>Trasferta</span><em>1</em><b>60.00</b></div><div class="tot"><span>Totale</span><b>1'950.00</b></div></div>
+            </div>
+            <div class="sc">
+              <div class="app-top"><b>Da seguire</b><i>Inizio</i></div>
+              <div class="docs"><div><em class="bad">scaduta</em><span>Fattura 0041 · da 12 giorni</span></div><div><em class="bad">in ritardo</em><span>Ordine 118 · consegna</span></div><div><em class="warn">da approvare</em><span>3 registrazioni di ore</span></div><div><em class="ok">firmato</em><span>Rapporto del 12.01 · da fatturare</span></div><div><em class="info">da fare</em><span>Richiamare un nuovo cliente</span></div></div>
+            </div>
+            <div class="sc">
+              <div class="app-top"><b>Ore della settimana</b><i>Ore</i></div>
+              <div class="hrs"><div><span>Marco</span><span>Ordine 118</span><b>8.0</b><em class="warn">da approvare</em></div><div><span>Luca</span><span>Assistenza</span><b>6.5</b><em class="info">extra da fatturare</em></div><div><span>Sara</span><span>Ufficio</span><b>4.0</b><em>fatturate</em></div><div><span>Marco</span><span>Ordine 121</span><b>2.5</b><em>fatturate</em></div><div><span>Luca</span><span>Ordine 118</span><b>7.0</b><em class="warn">da approvare</em></div></div>
+            </div>
+            <div class="sc">
+              <div class="app-top"><b>Soldi in movimento</b><i>Fatture</i></div>
+              <div class="kpis"><div><span>Incassato</span><b>62%</b></div><div><span>Scadute</span><b>1</b></div><div><span>Da pagare</span><b>2 fatture</b></div></div>
+              <div class="docs"><div><em class="ok">incassata</em><span>Fattura 0042</span></div><div><em class="bad">scaduta</em><span>Fattura 0041 · sollecito pronto</span></div><div><em class="info">pronta</em><span>Fattura 0043 · con QR</span></div></div>
+            </div>
+          </div>
+        </div></div>
+        <div class="lap-base"></div>
+          </div>
+          <div class="toasts" aria-hidden="true"><div class="toast"><i></i>Quanto ti resta davvero</div><div class="toast"><i></i>Preventivo in pochi secondi</div><div class="toast"><i></i>Cosa devi seguire oggi</div><div class="toast"><i></i>Chi ha lavorato dove</div><div class="toast"><i></i>Chi ti deve pagare</div></div>
+          <span class="cap">Schermate di esempio</span>
+        </div>
+      </div>
+      <div class="tp two p-siti">
+        <div>
+          <h3>Un sito che porta richieste.</h3>
+          <ul class="feat">
+            <li>In italiano, tedesco, francese e inglese</li>
+            <li>Richieste che arrivano pronte per rispondere su WhatsApp</li>
+            <li>Recensioni Google con un codice QR da lasciare al cliente</li>
+            <li>Prenotazioni, menu o catalogo, se ti servono</li>
+            <li>Dominio .ch intestato a te</li>
+          </ul>
+        </div>
+        <div class="browser">
+          <div class="bar">
+            <span class="url" id="site-url">tuaditta.ch</span>
+            <div class="langs" role="radiogroup" aria-label="Lingua dell'esempio">
+              <label><input type="radio" name="site-lang" id="site-lang-it" value="it" checked><span>IT</span></label>
+              <label><input type="radio" name="site-lang" id="site-lang-de" value="de"><span>DE</span></label>
+              <label><input type="radio" name="site-lang" id="site-lang-fr" value="fr"><span>FR</span></label>
+              <label><input type="radio" name="site-lang" id="site-lang-en" value="en"><span>EN</span></label>
+            </div>
+          </div>
+          <div class="page" aria-live="polite">
+            <img src="img/pittore-largo.webp" width="900" height="520" loading="lazy" alt="">
+            <strong id="site-h">Il tuo mestiere, raccontato bene.</strong>
+            <p id="site-p">Chi ti cerca trova subito cosa fai, dove lavori e come chiederti un preventivo.</p>
+            <span id="site-b">Chiedi un preventivo</span>
+          </div>
+        </div>
+      </div>
+      <div class="tp p-altro">
+        <h3>Quello che serve intorno.</h3>
+        <div class="minis">
+          <div class="mini"><b>Grafica e immagine</b><span>Logo, biglietti da visita, volantini, brochure, post per i social.</span></div>
+          <div class="mini"><b>Video e animazioni</b><span>Video di presentazione con voce narrante, spot animati.</span></div>
+          <div class="mini"><b>Modelli 3D e disegni</b><span>Piante in scala e viste per mostrare il risultato prima dei lavori.</span></div>
+          <div class="mini"><b>Documenti e traduzioni</b><span>Preventivi, fatture, condizioni generali, testi in quattro lingue.</span></div>
+          <div class="mini"><b>Dati e automazioni</b><span>Riepiloghi dai tuoi numeri, promemoria che partono da soli.</span></div>
+          <div class="mini"><b>Creazioni con intelligenza artificiale</b><span>Immagini, illustrazioni e brevi clip su misura.</span></div>
+          <div class="mini"><b>Consulenza organizzativa</b><span>Come perdere meno tempo in ufficio, con una proposta concreta.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="after"><a class="btn go" href="#contatto">Chiedi un preventivo gratuito</a><p>Hai in mente un'altra applicazione? La costruiamo come la vuoi tu. Già al lavoro per cinque aziende, dal broker assicurativo all'artigiano.</p></div>
+  </div>
+</section>
+
+<style>
+.work{padding-top:clamp(20px,4vw,48px)}
+.work .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.car-nav{display:flex;gap:8px}
+.car-nav button{width:44px;height:44px;border-radius:50%;border:0;background:var(--surface);color:var(--text);font:500 1.1rem/1 var(--sans);cursor:pointer;transition:background .15s,transform .15s}
+.car-nav button:hover{background:var(--tint);transform:translateY(-1px)}
+.trades{display:grid;grid-auto-flow:column;grid-auto-columns:68%;gap:12px;margin:clamp(20px,3.6vw,32px) calc(var(--gut) * -1) 0;padding:4px var(--gut) 14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--gut);scrollbar-width:none}
+.trades::-webkit-scrollbar{display:none}
+.trade{position:relative;min-width:0;scroll-snap-align:start;border-radius:26px;overflow:hidden;aspect-ratio:3/4;color:#fff;background:#111;box-shadow:var(--shadow)}
+.trade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.trade:hover img{transform:scale(1.06)}
+.trade::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 24%,rgba(0,0,0,.55) 58%,rgba(0,0,0,.92) 100%)}
+.trade div{position:absolute;left:16px;right:16px;bottom:16px;z-index:1}
+.trade h3{color:#fff;font-size:1.22rem;text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.trade p{margin-top:5px;font-size:.88rem;line-height:1.35;color:rgba(255,255,255,.86)}
+a.trade{display:block;text-decoration:none}
+.trade.you{background:linear-gradient(140deg,var(--acc),var(--acc2));color:var(--on-acc)}
+.trade.you::after{display:none}
+.trade.you::before{content:"+";position:absolute;right:18px;top:6px;font:300 4.4rem/1 var(--sans);opacity:.55}
+.trade.you h3{color:inherit;font-size:1.32rem}
+.trade.you p{color:inherit;opacity:.92}
+.trade.you span{display:inline-block;margin-top:12px;padding:9px 14px;border-radius:999px;background:var(--on-acc);color:var(--acc);font-weight:600;font-size:.86rem}
+@media (min-width:640px){.trades{grid-auto-columns:36%}}
+@media (min-width:980px){.trades{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin-left:0;margin-right:0;padding:0}.trade{aspect-ratio:5/4}.trade::after{background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.62) 46%,rgba(0,0,0,.93) 100%)}.trade.you::after{display:none}.car-nav{display:none}}
+.work small{display:block;margin-top:12px;font-size:.78rem;line-height:1.5;color:var(--muted);max-width:86ch}
+</style>
+<section class="work" id="mestieri">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="badge">Su misura</p>
+        <h2>Si adatta a <em>ogni tipo di ditta.</em></h2>
+        <p class="lead">Non vendiamo un programma uguale per tutti: lo costruiamo sulla tua attività, dallo studio al negozio, dal ristorante al cantiere. Qualche esempio.</p>
+      </div>
+      <div class="car-nav"><button type="button" id="tr-prev" aria-label="Mestiere precedente">←</button><button type="button" id="tr-next" aria-label="Mestiere successivo">→</button></div>
+    </div>
+    <div class="trades" id="trades" tabindex="0" aria-label="Esempi per mestiere, scorri di lato">
+      <article class="trade"><img src="img/ristorante.webp" width="800" height="800" loading="lazy" alt="Mano di un cuoco che finisce un piatto"><div><h3>Ristorante e bar</h3><p>Sito con menu in più lingue, prenotazioni, turni del personale.</p></div></article>
+      <article class="trade"><img src="img/parrucchiere.webp" width="800" height="800" loading="lazy" alt="Mani di un parrucchiere che tagliano una ciocca"><div><h3>Parrucchiere ed estetica</h3><p>Prenotazioni dal telefono, promemoria ai clienti, scheda di ognuno.</p></div></article>
+      <article class="trade"><img src="img/broker.webp" width="600" height="800" loading="lazy" alt="Mano che firma un documento"><div><h3>Broker e studi</h3><p>Clienti, pratiche e scadenze in un'applicazione propria.</p></div></article>
+      <article class="trade"><img src="img/garage.webp" width="800" height="800" loading="lazy" alt="Mani di un meccanico su un motore"><div><h3>Garage e carrozzeria</h3><p>Scheda di ogni veicolo, promemoria per collaudo e cambio gomme.</p></div></article>
+      <article class="trade"><img src="img/giardiniere.webp" width="800" height="800" loading="lazy" alt="Mani di un giardiniere che tagliano una siepe"><div><h3>Giardiniere</h3><p>Giri di manutenzione, contratti stagionali, fatture che si ripetono da sole.</p></div></article>
+      <article class="trade"><img src="img/pulizie.webp" width="800" height="800" loading="lazy" alt="Mano con guanto che pulisce un vetro"><div><h3>Impresa di pulizie</h3><p>Turni, squadre e controlli con foto, cliente per cliente.</p></div></article>
+      <article class="trade"><img src="img/falegname.webp" width="800" height="800" loading="lazy" alt="Mani di un falegname al lavoro su tavole di legno"><div><h3>Falegname</h3><p>Preventivi con misure e disegni, ordini di materiale, consegne in agenda.</p></div></article>
+      <article class="trade"><img src="img/elettricista.webp" width="600" height="800" loading="lazy" alt="Quadro elettrico"><div><h3>Elettricista</h3><p>Magazzino a codici QR, clienti, personale e costi in un posto solo.</p></div></article>
+      <article class="trade"><img src="img/idraulico.webp" width="600" height="800" loading="lazy" alt="Mani di un idraulico che montano un tubo"><div><h3>Idraulico e riscaldamento</h3><p>Fatture e solleciti senza complicazioni.</p></div></article>
+      <article class="trade"><img src="img/pittore.webp" width="600" height="800" loading="lazy" alt="Pittore di spalle che tinteggia un soffitto"><div><h3>Pittore e gessatore</h3><p>Sito in quattro lingue, richieste su WhatsApp, recensioni con QR.</p></div></article>
+      <article class="trade"><img src="img/costruzioni.webp" width="600" height="800" loading="lazy" alt="Edificio in costruzione"><div><h3>Impresa di costruzioni</h3><p>Ore, lavori a regia e acconti sotto controllo.</p></div></article>
+      <a class="trade you" href="#contatto"><div><h3>Il tuo mestiere non c'è?</h3><p>Si fa lo stesso. Lo costruiamo su misura, partendo da come lavori tu.</p><span>Raccontaci cosa ti serve →</span></div></a>
+    </div>
+    <small>Già al lavoro per cinque aziende, dal broker assicurativo all'impresa di costruzioni: i clienti restano riservati. Gli altri sono esempi di ciò che costruiamo su misura. Fotografie di repertorio.</small>
+  </div>
+</section>
+
+<style>
+.demo{overflow:hidden;position:relative}
+.demo::before{content:"";position:absolute;right:-12%;top:-30%;width:62%;height:90%;pointer-events:none;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 38%,transparent),transparent);filter:blur(30px)}
+.demo .wrap{position:relative}
+.demo-grid{display:grid;gap:clamp(24px,4.5vw,52px);margin-top:clamp(24px,4.5vw,44px);align-items:start}
+@media (min-width:900px){.demo-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"a s" "b s";grid-template-rows:auto 1fr}.pa{grid-area:a}.pb{grid-area:b}.sheet{grid-area:s}}
+.panel{display:grid;gap:20px;min-width:0}
+.field label,.field legend{display:block;font-size:.85rem;font-weight:550;margin-bottom:9px;color:var(--muted);padding:0}
+.field input[type=text]{width:100%;height:56px;padding:0 18px;border-radius:16px;border:1.5px solid var(--line);background:var(--surface);color:var(--text);font:600 1.1rem/1 var(--sans)}
+.field input[type=text]::placeholder{color:color-mix(in srgb,var(--text) 42%,transparent);font-weight:400}
+fieldset.field{border:0;margin:0;padding:0;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font:500 .98rem/1 var(--sans);color:var(--text);cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;height:44px;padding:0 17px;border-radius:999px;background:var(--surface);transition:background .15s,color .15s}
+.chips input:checked+span{background:var(--deep-text);color:var(--deep)}
+.chips input:focus-visible+span{outline:3px solid var(--acc);outline-offset:3px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0;font-size:.8rem;font-weight:600}
+.steps li{padding:7px 11px;border-radius:999px;background:var(--surface);color:var(--muted)}
+.steps li.on{background:var(--acc);color:var(--on-acc)}.steps li.done{color:var(--text)}
+.log{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.95rem}
+.log:empty{display:none}
+.log li{display:flex;gap:10px;align-items:baseline;animation:pop .35s both}
+.log time{font:400 .8rem/1 var(--mono);color:var(--muted)}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fine{font-size:.82rem;line-height:1.5;color:var(--muted)}
+.sheet{position:relative;background:#fff;color:#15171C;--doc-line:#E3E3E0;--doc-mute:#6A6F78;border-radius:14px;padding:clamp(18px,3.4vw,34px);box-shadow:0 40px 70px -24px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.1);transform:rotate(-.8deg);font-size:.95rem;min-width:0}
+.sheet-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding-bottom:16px;border-bottom:2px solid #15171C}
+.sheet-head strong{font:700 clamp(1.15rem,3.6vw,1.55rem)/1.05 var(--sans);letter-spacing:-.03em;overflow-wrap:anywhere}
+.sheet-head small{display:block;margin-top:6px;color:var(--doc-mute);font-size:.82rem}
+.sheet-head .meta{text-align:right;font:400 .76rem/1.5 var(--mono);color:var(--doc-mute);white-space:nowrap}
+.sheet-head .meta b{display:block;font:500 .92rem/1.2 var(--mono);color:#15171C}
+.rows{width:100%;border-collapse:collapse;margin-top:6px}
+.rows th{font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--doc-mute);text-align:left;padding:12px 0 8px}
+.rows td{padding:9px 0;border-top:1px solid var(--doc-line);vertical-align:top}
+.rows th:not(:first-child),.rows td:not(:first-child){text-align:right;white-space:nowrap;padding-left:10px}
+.rows td:not(:first-child){font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.86rem}
+.rows td:first-child{font-weight:500}
+.rows td:first-child small{display:none;font:400 .76rem/1.4 var(--mono);color:var(--doc-mute);margin-top:2px}
+@media (max-width:560px){.rows th:nth-child(2),.rows td:nth-child(2){display:none}}
+.q{display:flex;align-items:center;gap:8px;margin-top:7px;font:400 .8rem/1 var(--mono);color:var(--doc-mute)}
+.q button{width:36px;height:36px;flex:none;border-radius:50%;border:1.5px solid #D2D5DB;background:#fff;color:#15171C;font:600 1.15rem/1 var(--sans);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{background:#F1F2F5;border-color:#15171C}
+.q b{min-width:4.6em;text-align:center;font-weight:600;color:#15171C}
+.tot{display:grid;justify-content:end;gap:4px;margin-top:10px;padding-top:10px;border-top:2px solid #15171C;font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.9rem}
+.tot div{display:flex;justify-content:space-between;gap:28px}
+.tot div span:first-child{color:var(--doc-mute)}
+.tot .big{font-weight:500;font-size:1.25rem;margin-top:4px}
+.tot .big span:first-child{color:#15171C}
+.cut{display:flex;align-items:center;gap:8px;margin:20px calc(clamp(18px,3.4vw,34px) * -1) 16px;color:var(--doc-mute);font-size:.8rem}
+.cut::before,.cut::after{content:"";flex:1;border-top:1.5px dashed var(--doc-mute)}
+.slip{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+.slip svg{width:clamp(96px,26vw,132px);height:auto;display:block}
+.slip h4{margin:0 0 6px;font:650 .95rem/1.1 var(--sans);letter-spacing:-.02em}
+.slip dl{margin:0;display:grid;gap:6px;font-size:.8rem;line-height:1.3}
+.slip dt{font-size:.64rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--doc-mute)}
+.slip dd{margin:2px 0 0;font-weight:500;overflow-wrap:anywhere}
+.stamp{position:absolute;right:8%;top:34%;padding:8px 16px;border:4px solid var(--ok);border-radius:10px;color:var(--ok);font:800 clamp(1.5rem,6vw,2.3rem)/1 var(--sans);letter-spacing:.04em;transform:rotate(-12deg) scale(2.2);opacity:0;pointer-events:none;background:rgba(255,255,255,.72)}
+.sheet.paid .stamp{opacity:.92;transform:rotate(-12deg) scale(1);transition:transform .32s cubic-bezier(.2,1.4,.4,1),opacity .2s}
+.sheet .tag{position:absolute;left:clamp(18px,3.4vw,34px);top:-12px;background:linear-gradient(95deg,var(--acc),var(--acc2));color:var(--on-acc);font-size:.7rem;font-weight:650;letter-spacing:.05em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+</style>
+<section class="demo deep island" id="demo">
+  <div class="wrap">
+    <p class="badge">Demo dal vivo</p>
+    <h2>Provalo <em>adesso.</em></h2>
+    <p class="lead">I prezzi sono già dentro. Cambia le quantità con + e −: il documento è pronto in pochi secondi. Poi incassalo.</p>
+    <div class="demo-grid">
+      <div class="panel pa">
+        <div class="field">
+          <label for="demo-ditta">Nome della tua ditta</label>
+          <input type="text" id="demo-ditta" maxlength="40" placeholder="La tua ditta Sagl" autocomplete="organization">
+        </div>
+        <fieldset class="field">
+          <legend>Attività, qualche esempio</legend>
+          <div class="chips">
+            <label><input type="radio" name="demo-mestiere" id="demo-m-falegname" value="falegname" checked><span>Falegname</span></label>
+            <label><input type="radio" name="demo-mestiere" id="demo-m-studio" value="studio"><span>Studio</span></label>
+            <label><input type="radio" name="demo-mestiere" id="demo-m-garage" value="garage"><span>Garage</span></label>
+            <label><input type="radio" name="demo-mestiere" id="demo-m-catering" value="catering"><span>Catering</span></label>
+            <label><input type="radio" name="demo-mestiere" id="demo-m-giardiniere" value="giardiniere"><span>Giardiniere</span></label>
+            <label><input type="radio" name="demo-mestiere" id="demo-m-pulizie" value="pulizie"><span>Pulizie</span></label>
+            <label><input type="radio" name="demo-mestiere" id="demo-m-elettricista" value="elettricista"><span>Elettricista</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="sheet" id="demo-sheet">
+        <span class="tag">Esempio</span>
+        <div class="sheet-head">
+          <div><strong id="doc-ditta">La tua ditta Sagl</strong><small id="doc-mestiere">Falegname</small></div>
+          <div class="meta"><b>Fattura 2027-0042</b><span id="doc-data">29.12.2026</span><br>30 giorni netto</div>
+        </div>
+        <table class="rows">
+          <thead><tr><th>Descrizione e quantità</th><th>Prezzo</th><th>CHF</th></tr></thead>
+          <tbody id="doc-rows">
+          </tbody>
+        </table>
+        <div class="tot">
+          <div><span>Totale IVA esclusa</span><span id="doc-sub">3'080.00</span></div>
+          <div><span>IVA 8.1%</span><span id="doc-iva">249.48</span></div>
+          <div class="big"><span>Da pagare CHF</span><span id="doc-tot">3'329.48</span></div>
+        </div>
+        <div class="cut" aria-hidden="true">✂ sezione pagamento</div>
+        <div class="slip">
+          <svg viewBox="-1 -1 27 27" role="img" aria-label="Codice QR decorativo con croce svizzera">
+            <rect x="-1" y="-1" width="27" height="27" fill="#fff"/>
+            <path id="doc-qr" fill="#15171C" fill-rule="evenodd" d="M0 0h7v7h-7zM1 1h5v5h-5zM2 2h3v3h-3zM18 0h7v7h-7zM19 1h5v5h-5zM20 2h3v3h-3zM0 18h7v7h-7zM1 19h5v5h-5zM2 20h3v3h-3zM9 0h1v1h-1zM10 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM9 1h1v1h-1zM13 1h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM16 2h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM13 3h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM11 6h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM7 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM6 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM24 13h1v1h-1zM1 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM7 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM5 15h1v1h-1zM17 15h1v1h-1zM24 15h1v1h-1zM0 16h1v1h-1zM1 16h1v1h-1zM3 16h1v1h-1zM5 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM9 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM8 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM17 19h1v1h-1zM22 19h1v1h-1zM9 20h1v1h-1zM11 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM24 21h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM19 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1z"/>
+            <rect x="9" y="9" width="7" height="7" fill="#15171C" stroke="#fff" stroke-width=".7"/>
+            <rect x="11.65" y="10.2" width="1.7" height="4.6" fill="#fff"/><rect x="10.2" y="11.65" width="4.6" height="1.7" fill="#fff"/>
+          </svg>
+          <div>
+            <h4>Sezione pagamento</h4>
+            <dl>
+              <div><dt>Pagabile a</dt><dd id="doc-ditta2">La tua ditta Sagl</dd></div>
+              <div><dt>Importo</dt><dd class="num">CHF <span id="doc-tot2">3'329.48</span></dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="stamp" aria-hidden="true">PAGATA</div>
+      </div>
+      <div class="panel pb">
+        <ol class="steps" id="demo-steps" aria-label="Stato della fattura">
+          <li class="on">Bozza</li><li>Inviata</li><li>Sollecito</li><li>Pagata</li>
+        </ol>
+        <div><button class="btn go" type="button" id="demo-next">Invia la fattura</button></div>
+        <ul class="log" id="demo-log" aria-live="polite"></ul>
+        <p class="fine">Dati e importi inventati, solo per provare. Nel tuo programma mettiamo le funzioni che servono a te. Il codice QR qui è decorativo: in quello vero è il codice ufficiale dei pagamenti svizzeri.</p>
+        <div><a class="btn" href="#contatto">Chiedi un preventivo gratuito</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.plans{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:clamp(20px,3.6vw,32px)}
+@media (min-width:860px){.plans{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.plan{background:var(--surface);border-radius:26px;padding:22px 22px 24px;display:grid;gap:9px;align-content:start}
+.plan.hot{background:var(--deep);color:var(--deep-text);--muted:var(--deep-muted);box-shadow:var(--shadow)}
+.plan h3{font-size:1.12rem}
+.plan .from{font-size:.8rem;font-weight:600;letter-spacing:.02em;color:var(--muted);margin-bottom:-5px}
+.plan .amt{font:680 clamp(2rem,8vw,2.6rem)/1 var(--sans);letter-spacing:-.045em;white-space:nowrap}
+.plan.hot .amt{color:var(--acc-soft)}
+.plan>p:not(.from):not(.amt){color:var(--muted);font-size:.95rem;line-height:1.45}
+.prs{display:grid;gap:8px;margin:2px 0}
+.pr{display:grid;grid-template-columns:auto 1fr;align-items:end;gap:2px 10px;padding:11px 14px;border-radius:18px;background:var(--card)}
+.plan.hot .pr{background:rgba(255,255,255,.08)}
+.pr span{font-size:.72rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pr span em{display:block;margin-top:3px;font-style:normal;font-weight:500;font-size:.8rem;letter-spacing:0;text-transform:none;white-space:nowrap}
+.pr b{justify-self:end;font:680 clamp(1.3rem,5.6vw,1.6rem)/1.1 var(--sans);letter-spacing:-.04em;white-space:nowrap}
+.plan.hot .pr b{color:var(--acc-soft)}
+.pr b small{display:inline;margin:0;max-width:none;font-size:.52em;line-height:inherit;font-weight:600;letter-spacing:0;color:inherit}
+.pr i{grid-column:1/-1;margin-top:2px;font-style:normal;font-size:.86rem;color:var(--muted)}
+@media (max-width:359px){.pr{grid-template-columns:minmax(0,1fr)}.pr b{justify-self:start}}
+.plan{min-width:0}
+@media (max-width:859px){.plan.slim{padding:16px 22px;gap:4px}.plan.slim .prs{display:none}.plan.slim h3::after{content:" · su preventivo";font-weight:500;color:var(--muted)}}
+.plan .inc{font-size:.88rem!important;line-height:1.4!important}
+.clear{margin-top:14px;font-weight:600;letter-spacing:-.01em;max-width:60ch}
+.terms{margin-top:10px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:start}
+.terms details{background:var(--surface);border-radius:20px;padding:0 18px}
+.terms.one{grid-template-columns:minmax(0,1fr);max-width:720px}
+.terms summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:15px 0;font-weight:600;letter-spacing:-.02em}
+.terms summary::-webkit-details-marker{display:none}
+.terms summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--card);font:400 1.2rem/1 var(--mono);color:var(--acc-text);transition:transform .2s}
+.terms details[open] summary::after{transform:rotate(45deg)}
+.terms ul{list-style:none;margin:0;padding:0 0 16px;display:grid;gap:9px;font-size:.93rem;line-height:1.45;color:var(--muted)}
+.terms li{display:flex;gap:9px;align-items:baseline}
+.terms li::before{content:"";flex:none;width:.6em;height:.6em;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.plan ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:7px;font-size:.93rem}
+.plan li{display:flex;gap:9px;align-items:baseline}
+.plan li::before{content:"";flex:none;width:.7em;height:.7em;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.promo{display:inline-block;margin-top:14px;padding:10px 16px;border-radius:999px;background:var(--tint);color:var(--acc-text);font-weight:550;font-size:.95rem;line-height:1.3}
+.promo b{font-weight:700}
+.price small{display:block;margin-top:14px;font-size:.82rem;line-height:1.5;color:var(--muted);max-width:86ch}
+</style>
+<section class="price" id="prezzi">
+  <div class="wrap">
+    <p class="badge">Prezzi di lancio</p>
+    <h2>Subito o a rate. <em>Scegli tu.</em></h2>
+    <p class="promo">Prezzi di lancio per i preventivi chiesti entro il <b>30 giugno 2027</b>.</p>
+    <div class="plans">
+      <article class="plan hot"><h3>Applicazione gestionale</h3>
+        <div class="prs">
+          <div class="pr"><span>Compri<em>a partire da</em></span><b>CHF 2'900</b><i>una volta: è tua subito</i></div>
+          <div class="pr"><span>A rate<em>a partire da</em></span><b>CHF 199 <small>al mese</small></b><i>24 rate, più avvio da CHF 490</i></div>
+        </div>
+        <p class="inc">Su misura · telefono e computer · guida e dati di prova</p></article>
+      <article class="plan"><h3>Sito</h3>
+        <div class="prs">
+          <div class="pr"><span>Compri<em>a partire da</em></span><b>CHF 900</b><i>una volta: è tuo subito</i></div>
+          <div class="pr"><span>A rate<em>a partire da</em></span><b>CHF 59 <small>al mese</small></b><i>24 rate, più avvio da CHF 290</i></div>
+        </div>
+        <p class="inc">Su misura · una lingua · richieste pronte su WhatsApp</p></article>
+      <article class="plan slim"><h3>Tutto su misura</h3><div class="prs"><div class="pr"><span>Prezzo</span><b>Su preventivo</b><i>scritto e gratuito, prima di iniziare</i></div></div><p class="inc">Più persone e ruoli · magazzino · documenti · più lingue · video. Preventivo scritto e gratuito.</p></article>
+    </div>
+    <p class="clear">Nella rata ci sono il programma e il servizio: rete, manutenzione e una piccola modifica al mese. La manutenzione la disdici quando vuoi. Pagate le 24 rate, è tuo.</p>
+    <div class="terms one">
+      <details><summary>Modifiche comprese: quante e quali</summary><ul>
+        <li>Errori del programma: li correggiamo sempre e non contano come modifiche.</li>
+        <li>Se compri: 3 modifiche comprese nel primo anno, fino a 1 ora l'una.</li>
+        <li>A rate, con la manutenzione attiva: una modifica al mese, fino a 30 minuti. Quelle non usate non si accumulano.</li>
+        <li>Funzioni nuove o lavori più lunghi: preventivo scritto, prima di iniziare.</li></ul></details>
+    </div>
+    <small>Prezzi in franchi, IVA esclusa. Sono punti di partenza: prezzo esatto e condizioni complete sono nel preventivo e nel contratto, scritti, prima di iniziare.</small>
+    <div class="after"><a class="btn go" href="#contatto">Chiedi un preventivo gratuito</a></div>
+  </div>
+</section>
+
+<style>
+.how{padding-top:0}
+.stepsgrid{list-style:none;margin:clamp(22px,4vw,36px) 0 0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));counter-reset:s}
+@media (min-width:900px){.stepsgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stepsgrid li{counter-increment:s;background:var(--surface);border-radius:24px;padding:18px 18px 20px;display:grid;gap:6px;align-content:start;transition:transform .2s}
+.stepsgrid li:hover{transform:translateY(-3px)}
+.stepsgrid li::before{content:counter(s);font:680 2.8rem/1 var(--sans);letter-spacing:-.05em;color:var(--acc);background:linear-gradient(120deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.stepsgrid h3{font-size:1.02rem}
+.stepsgrid p{color:var(--muted);font-size:.9rem;line-height:1.4}
+.faq{margin-top:14px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+.faq details{background:var(--surface);border-radius:20px;padding:0 18px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 0;font-weight:600;letter-spacing:-.02em;font-size:1.05rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--card);font:400 1.2rem/1 var(--mono);color:var(--acc-text);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:var(--muted);max-width:60ch}
+</style>
+<section class="how" id="metodo">
+  <div class="wrap">
+    <p class="badge">Come lavoriamo</p>
+    <h2>Quattro passi, <em>tutti per iscritto.</em></h2>
+    <ol class="stepsgrid">
+      <li><h3>Ci racconti come lavori</h3><p>Di persona o in videochiamata, dove sei tu. Gratis.</p></li>
+      <li><h3>Preventivo scritto, su misura</h3><p>Sai quanto spendi prima di iniziare. Nessuna sorpresa dopo.</p></li>
+      <li><h3>Lo provi con dati finti</h3><p>Lo usi sul serio quando ti convince.</p></li>
+      <li><h3>Consegna</h3><p>Accessi e guida. La copia del codice quando è tuo.</p></li>
+    </ol>
+    <div class="faq">
+      <details><summary>È un programma uguale per tutti?</summary><p>No. Ogni lavoro è su misura: partiamo da come lavori tu e costruiamo solo quello che ti serve. I mestieri che vedi sopra sono esempi.</p></details>
+      <details><summary>Quanto costa?</summary><p>Fino al 30 giugno 2027 valgono i prezzi di lancio, IVA esclusa. Se compri: un sito a partire da CHF 900, un'applicazione gestionale a partire da CHF 2'900, una volta sola; a parte paghi solo il servizio in rete al fornitore, di solito qualche decina di franchi al mese. A rate: a partire da CHF 59 e da CHF 199 al mese, 24 rate più l'avvio. Nella rata ci sono anche servizio in rete e manutenzione, e la manutenzione la disdici quando vuoi. Il prezzo esatto lo sai prima di iniziare: il preventivo è gratuito e scritto. Siamo una struttura piccola e parli direttamente con chi costruisce il programma, senza agenzia in mezzo.</p></details>
+      <details><summary>Lavorate solo in Ticino?</summary><p>No. La sede è a Lugano, ma lavoriamo in tutta la Svizzera: ci sentiamo in videochiamata e, quando serve, ci vediamo di persona.</p></details>
+      <details><summary>Di chi è il programma?</summary><p>Se compri, lo usi per sempre e a noi non devi nessun canone: a pagamento ricevuto ricevi una copia completa del codice e puoi farlo adattare alla tua azienda, da noi o da chi vuoi. Se paghi a rate, resta di Siteelite fino all'ultima delle 24 rate; poi è tuo, come se l'avessi comprato. I tuoi dati restano tuoi e ti vengono sempre restituiti. In tutti e due i casi i diritti d'autore restano a Siteelite: non puoi rivenderlo né cederlo ad altri.</p></details>
+      <details><summary>Quanto ci vuole?</summary><p>I tempi sono scritti nel preventivo. Di solito parliamo di settimane, non di mesi.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{position:relative;overflow:hidden;background:linear-gradient(125deg,var(--acc),var(--acc2));color:var(--on-acc)}
+.contact::before{content:"";position:absolute;left:-10%;top:-60%;width:70%;height:140%;pointer-events:none;background:radial-gradient(closest-side,rgba(255,255,255,.28),transparent)}
+.contact .wrap{position:relative}
+.contact .badge{background:color-mix(in srgb,var(--on-acc) 16%,transparent);color:var(--on-acc)}
+.contact .badge::before{background:var(--on-acc)}
+.contact h2{font-size:clamp(2.3rem,9vw,4.8rem);line-height:.96;letter-spacing:-.05em}
+.contact h2 em{background:none;-webkit-text-fill-color:currentColor;color:inherit}
+.contact .lead{color:inherit;opacity:.94}
+.contact-grid{display:grid;gap:clamp(24px,5vw,60px);margin-top:clamp(20px,4vw,36px)}
+@media (min-width:900px){.contact-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.form{display:grid;gap:14px}
+.form label{display:block;font-size:.85rem;font-weight:550;margin-bottom:8px}
+.form input,.form textarea{width:100%;border:1.5px solid color-mix(in srgb,var(--on-acc) 45%,transparent);border-radius:16px;background:color-mix(in srgb,var(--on-acc) 14%,transparent);color:var(--on-acc);font:500 1.05rem/1.4 var(--sans);padding:14px 16px}
+.form input{height:54px;padding-top:0;padding-bottom:0}
+.form textarea{min-height:96px;resize:vertical}
+.form ::placeholder{color:color-mix(in srgb,var(--on-acc) 62%,transparent);font-weight:400}
+.contact .btn{background:var(--on-acc);color:var(--acc);min-height:58px;font-size:1.05rem;width:100%;box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+.contact :focus-visible{outline-color:var(--on-acc)}
+.form small{font-size:.86rem;line-height:1.4;opacity:.88}
+.who{display:grid;gap:16px;align-content:start;font-size:1.02rem}
+.who .tel{font:680 clamp(2rem,7.4vw,3rem)/1 var(--sans);letter-spacing:-.05em;text-decoration:none}
+.who small{display:block;font-size:.82rem;font-weight:550;margin-bottom:5px;opacity:.82}
+</style>
+<section class="contact island" id="contatto">
+  <div class="wrap">
+    <p class="badge">Contatto</p>
+    <h2>Chiedi un preventivo <em>gratuito.</em></h2>
+    <p class="lead">Senza impegno. Prezzi accessibili, scritti prima di iniziare.</p>
+    <div class="contact-grid">
+      <form class="form" id="c-form" novalidate>
+        <div><label for="c-nome">Come ti chiami</label><input type="text" id="c-nome" autocomplete="name" placeholder="Nome e ditta"></div>
+        <div><label for="c-msg">Cosa ti serve</label><textarea id="c-msg" placeholder="Che mestiere fai e cosa ti fa perdere più tempo."></textarea></div>
+        <a class="btn" id="c-wa" href="https://wa.me/41788198592" target="_blank" rel="noopener">Apri WhatsApp con il messaggio pronto</a>
+        <small>Il modulo non spedisce niente da solo: prepara il messaggio, lo invii tu.</small>
+      </form>
+      <div class="who">
+        <div><small>Telefono e WhatsApp</small><a class="tel" href="tel:+41788198592">078 819 85 92</a></div>
+        <div><small>Risponde</small>Luigi Manna, titolare</div>
+        <div><small>Dove lavoriamo</small>In tutta la Svizzera, anche a distanza</div>
+        <div><small>Sede</small>Siteelite-be your best Sagl<br>Via Gerso 17, 6900 Lugano</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{padding:34px 0 20px;font-size:.86rem;color:var(--muted)}
+.foot .wrap{display:grid;gap:10px}
+.foot .brand{font-size:1.15rem;color:var(--text)}
+.foot p{max-width:72ch}
+.pal{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:10px;padding:8px 12px 8px 16px;border-radius:999px;background:rgba(18,20,26,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;border:1px solid rgba(255,255,255,.2);box-shadow:0 14px 32px -10px rgba(0,0,0,.6);font-size:.72rem;font-weight:550;line-height:1.15;white-space:nowrap}
+.pal label{cursor:pointer;display:block}
+.pal input{position:absolute;opacity:0;pointer-events:none}
+.pal i{display:block;width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background:linear-gradient(135deg,var(--a) 0 50%,var(--b) 50% 100%)}
+.pal input:checked+i{border-color:#fff;box-shadow:0 0 0 3px rgba(18,20,26,.92),0 0 0 5px #fff}
+.pal input:focus-visible+i{outline:3px solid #fff;outline-offset:4px}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="#inizio" aria-label="Siteelite, torna all'inizio"><img class="lg-m lg-k" src="img/logo-simbolo.png" alt="" width="169" height="168"><img class="lg-w lg-k" src="img/logo-scritta.png" alt="Siteelite" width="477" height="44"><img class="lg-m lg-b" src="img/logo-simbolo-b.png" alt="" width="169" height="168"><img class="lg-w lg-b" src="img/logo-scritta-b.png" alt="Siteelite" width="477" height="44"></a>
+    <p>Meno ufficio, più mestiere.</p>
+    <p>Siteelite-be your best Sagl · Via Gerso 17, 6900 Lugano · CHE-444.509.831</p>
+    <p>Protezione dei dati: questo sito non usa cookie né strumenti di tracciamento. Il modulo di contatto non invia dati a Siteelite: prepara un messaggio che parte dal tuo WhatsApp solo se lo invii tu. Il sito è ospitato da GitHub Pages (GitHub, Stati Uniti), che per ragioni tecniche registra l'indirizzo IP di chi lo visita.</p>
+    <p>Fotografie di repertorio: Pexels. © 2026 Siteelite-be your best Sagl</p>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var chf=function(n){return n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,"'")};
+
+  /* ---- Elenco: sul telefono cinque righe, le altre a richiesta ---- */
+  var pa=document.querySelector(".p-app"),bm=document.querySelector(".ba-more");
+  if(pa&&bm){pa.classList.add("cut");bm.addEventListener("click",function(){var o=pa.classList.toggle("all");bm.setAttribute("aria-expanded",o?"true":"false");bm.textContent=o?"Mostra meno":"Mostra tutte e 9"})}
+  /* ---- Lavori: scorrimento laterale ---- */
+  var tr=$("trades");
+  function slide(dir){var c=tr.querySelector(".trade");var w=c?c.getBoundingClientRect().width+12:260;tr.scrollBy({left:dir*w,behavior:"smooth"})}
+  $("tr-prev").addEventListener("click",function(){slide(-1)});
+  $("tr-next").addEventListener("click",function(){slide(1)});
+  tr.addEventListener("keydown",function(e){if(e.key==="ArrowRight"){slide(1);e.preventDefault()}else if(e.key==="ArrowLeft"){slide(-1);e.preventDefault()}});
+
+  /* ---- Apertura: la cifra sale ---- */
+  var hn=$("hub-n");
+
+  document.addEventListener("animationend",function(e){if(e.animationName==="lg-sym")e.target.classList.add("done")});
+  (function(){var fb=document.querySelector(".foot .brand");
+    if(!fb||!("IntersectionObserver" in window)||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+    fb.classList.add("wait");
+    var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){fb.classList.remove("wait");fb.classList.add("go");io.disconnect()}})},{threshold:.6});
+    io.observe(fb)})();
+  if(hn&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var HT=6240,h0=0;hn.textContent="0";
+    setTimeout(function(){requestAnimationFrame(function su(t){if(!h0)h0=t;var k=Math.min(1,(t-h0)/1100),e=1-Math.pow(1-k,3);hn.textContent=String(Math.round(HT*e)).replace(/\B(?=(\d{3})+(?!\d))/g,"'");if(k<1)requestAnimationFrame(su)})},1500);
+  }
+
+  /* ---- Demo fattura ---- */
+  var TRADES={
+    falegname:{nome:"Falegname",righe:[["Armadio a muro su misura",1,"pz",2450],["Posa e regolazione",6,"ore",95],["Trasferta",1,"forfait",60]]},
+    studio:{nome:"Studio",righe:[["Consulenza",4,"ore",140],["Pratica completa",1,"pz",380],["Spese vive",1,"forfait",45]]},
+    garage:{nome:"Garage",righe:[["Servizio annuale",1,"forfait",390],["Pastiglie freni anteriori",1,"set",186],["Manodopera meccanico",2.5,"ore",120]]},
+    catering:{nome:"Catering",righe:[["Menu aperitivo",40,"persone",28],["Personale di sala",6,"ore",55],["Consegna e allestimento",1,"forfait",120]]},
+    giardiniere:{nome:"Giardiniere",righe:[["Manutenzione giardino",5,"ore",72],["Taglio siepi",18,"m",9],["Smaltimento verde",1,"forfait",55]]},
+    pulizie:{nome:"Impresa di pulizie",righe:[["Pulizia di fine cantiere",1,"forfait",680],["Pulizia vetri",42,"m²",4.5],["Trasferta",1,"forfait",40]]},
+    elettricista:{nome:"Elettricista",righe:[["Manodopera elettricista",6,"ore",95],["Prese e interruttori",8,"pz",24.5],["Trasferta",1,"forfait",45]]}
+  };
+  var IVA=0.081, shown=3329.48, raf=0;
+  function qrPath(seed){
+    var h=2166136261,i,x,y,d="",N=25;
+    for(i=0;i<seed.length;i++){h^=seed.charCodeAt(i);h=Math.imul(h,16777619)}
+    function rnd(){h^=h<<13;h^=h>>>17;h^=h<<5;return (h>>>0)/4294967296}
+    function fin(a,b){d+="M"+a+" "+b+"h7v7h-7zM"+(a+1)+" "+(b+1)+"h5v5h-5zM"+(a+2)+" "+(b+2)+"h3v3h-3z"}
+    fin(0,0);fin(N-7,0);fin(0,N-7);
+    for(y=0;y<N;y++)for(x=0;x<N;x++){
+      var corner=(x<8&&y<8)||(x>N-9&&y<8)||(x<8&&y>N-9), mid=(x>7&&x<17&&y>7&&y<17), r=rnd();
+      if(!corner&&!mid&&r>.5)d+="M"+x+" "+y+"h1v1h-1z";
+    }
+    return d;
+  }
+  function trade(){var r=document.querySelector('input[name="demo-mestiere"]:checked');return r?r.value:"falegname"}
+  function ditta(){var v=$("demo-ditta").value.trim();return v||"La tua ditta Sagl"}
+  function tween(to){
+    cancelAnimationFrame(raf);
+    var from=shown,t0=performance.now(),still=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function step(t){
+      var k=still?1:Math.min(1,(t-t0)/450),e=1-Math.pow(1-k,3),v=from+(to-from)*e;
+      $("doc-tot").textContent=chf(v);$("doc-tot2").textContent=chf(v);
+      if(k<1)raf=requestAnimationFrame(step);else shown=to;
+    }
+    raf=requestAnimationFrame(step);
+  }
+  var Q={};
+  function qta(k){if(!Q[k])Q[k]=TRADES[k].righe.map(function(r){return r[1]});return Q[k]}
+  function passo(r){return r[2]==="ore"?0.5:(r[2]==="m²"||r[2]==="m"||r[2]==="persone")?(r[1]>=100?10:r[1]>=20?5:1):1}
+  function num(n){return String(Math.round(n*100)/100)}
+  function render(){
+    var key=trade(),T=TRADES[key],q=qta(key),sub=0,html="",name=ditta();
+    T.righe.forEach(function(r,i){var tot=q[i]*r[3];sub+=tot;
+      html+="<tr><td>"+r[0]+"<span class=\"q\"><button type=\"button\" data-i=\""+i+"\" data-d=\"-1\" aria-label=\"Meno: "+r[0]+"\">−</button><b>"+num(q[i])+" "+r[2]+"</b><button type=\"button\" data-i=\""+i+"\" data-d=\"1\" aria-label=\"Più: "+r[0]+"\">+</button></span></td><td>"+chf(r[3])+"</td><td>"+chf(tot)+"</td></tr>"});
+    var iva=Math.round(sub*IVA*100)/100,tot=Math.round((sub+iva)*100)/100;
+    $("doc-rows").innerHTML=html;
+    $("doc-sub").textContent=chf(sub);$("doc-iva").textContent=chf(iva);
+    $("doc-ditta").textContent=name;$("doc-ditta2").textContent=name;
+    $("doc-mestiere").textContent=T.nome;
+    $("doc-qr").setAttribute("d",qrPath(name+"|"+key+"|"+chf(tot)));
+    tween(tot);
+  }
+  $("doc-rows").addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest("button[data-i]"):null;if(!b)return;
+    var k=trade(),i=+b.getAttribute("data-i"),dd=+b.getAttribute("data-d"),r=TRADES[k].righe[i],q=qta(k);
+    q[i]=Math.max(0,Math.round((q[i]+dd*passo(r))*100)/100);
+    if(typeof fase!=="undefined"&&fase>0){fase=0;$("demo-log").innerHTML="";fasi()}
+    render();
+    var nb=$("doc-rows").querySelector('button[data-i="'+i+'"][data-d="'+dd+'"]');if(nb)nb.focus();
+  });
+  var d=new Date(),p2=function(n){return (n<10?"0":"")+n};
+  $("doc-data").textContent=p2(d.getDate())+"."+p2(d.getMonth()+1)+"."+d.getFullYear();
+  $("demo-ditta").addEventListener("input",render);
+  document.querySelectorAll('input[name="demo-mestiere"]').forEach(function(r){r.addEventListener("change",render)});
+  render();
+
+  var FASI=[["Invia la fattura","Fattura inviata al cliente, con QR."],["Manda il sollecito","Dopo 30 giorni: sollecito partito da solo."],["Segna come pagata","Pagamento registrato. Fattura chiusa."],["Ricomincia",""]],fase=0;
+  function fasi(){
+    var li=$("demo-steps").children,i;
+    for(i=0;i<li.length;i++){li[i].className=i<fase?"done":(i===fase?"on":"")}
+    $("demo-next").textContent=FASI[fase][0];
+    $("demo-sheet").classList.toggle("paid",fase===3);
+  }
+  $("demo-next").addEventListener("click",function(){
+    if(fase===3){fase=0;$("demo-log").innerHTML="";fasi();return}
+    var n=new Date(),li=document.createElement("li");
+    li.innerHTML="<time>"+p2(n.getHours())+":"+p2(n.getMinutes())+"</time><span>"+FASI[fase][1]+"</span>";
+    $("demo-log").appendChild(li);fase++;fasi();
+  });
+
+  /* ---- Esempio sito in più lingue ---- */
+  var LANG={
+    it:["tuaditta.ch","Il tuo mestiere, raccontato bene.","Chi ti cerca trova subito cosa fai, dove lavori e come chiederti un preventivo.","Chiedi un preventivo"],
+    de:["tuaditta.ch/de","Ihr Handwerk, gut erzählt.","Wer Sie sucht, sieht sofort, was Sie machen, wo Sie arbeiten und wie man eine Offerte anfragt.","Offerte anfragen"],
+    fr:["tuaditta.ch/fr","Votre métier, bien raconté.","Qui vous cherche voit tout de suite ce que vous faites, où vous travaillez et comment demander un devis.","Demander un devis"],
+    en:["tuaditta.ch/en","Your trade, well told.","Whoever looks for you sees at once what you do, where you work and how to ask for a quote.","Ask for a quote"]
+  };
+  document.querySelectorAll('input[name="site-lang"]').forEach(function(r){r.addEventListener("change",function(){
+    var L=LANG[r.value];if(!L||!r.checked)return;
+    $("site-url").textContent=L[0];$("site-h").textContent=L[1];$("site-p").textContent=L[2];$("site-b").textContent=L[3];
+  })});
+
+  /* ---- Contatto: prepara il messaggio WhatsApp ---- */
+  function wa(){
+    var n=$("c-nome").value.trim(),m=$("c-msg").value.trim();
+    var t="Buongiorno, vi scrivo dal sito siteelite.ch per un preventivo.";
+    if(n)t+="\nSono "+n+".";
+    if(m)t+="\n"+m;
+    $("c-wa").href="https://wa.me/41788198592?text="+encodeURIComponent(t);
+  }
+  ["c-nome","c-msg"].forEach(function(id){$(id).addEventListener("input",wa);$(id).addEventListener("change",wa)});
+  $("c-form").addEventListener("submit",function(e){e.preventDefault()});
+  wa();
+
+})();
+</script>
+
+</body>
+</html>
